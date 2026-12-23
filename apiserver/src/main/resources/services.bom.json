@@ -70,6 +70,29 @@
       ]
     },
     {
+      "bom-ref": "service:com.sonatype.guide",
+      "provider": {
+        "name": "Sonatype",
+        "url": [
+          "https://sonatype.com"
+        ]
+      },
+      "group": "com.sonatype.guide",
+      "name": "Sonatype Guide",
+      "description": "Optional vulnerability analyzer. Queried by component package URL to retrieve known vulnerabilities.",
+      "endpoints": [
+        "https://api.guide.sonatype.com/components/vulnerabilities"
+      ],
+      "authenticated": false,
+      "x-trust-boundary": true,
+      "data": [
+        {
+          "classification": "public",
+          "flow": "inbound"
+        }
+      ]
+    },
+    {
       "bom-ref": "service:com.cyberriskanalytics.vulndb",
       "provider": {
         "name": "Risk Based Security",

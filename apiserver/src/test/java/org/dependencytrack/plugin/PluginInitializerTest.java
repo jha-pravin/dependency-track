@@ -32,6 +32,7 @@ import org.dependencytrack.vulnanalysis.checkmarx.CheckmarxVulnAnalyzerPlugin;
 import org.dependencytrack.vulnanalysis.internal.InternalVulnAnalyzerPlugin;
 import org.dependencytrack.vulnanalysis.ossindex.OssIndexVulnAnalyzerPlugin;
 import org.dependencytrack.vulnanalysis.snyk.SnykVulnAnalyzerPlugin;
+import org.dependencytrack.vulnanalysis.sonatypeguide.SonatypeGuideVulnAnalyzerPlugin;
 import org.dependencytrack.vulnanalysis.trivy.TrivyVulnAnalyzerPlugin;
 import org.dependencytrack.vulnanalysis.vulndb.VulnDbVulnAnalyzerPlugin;
 import org.dependencytrack.vulndatasource.github.GitHubVulnDataSourcePlugin;
@@ -109,6 +110,7 @@ class PluginInitializerTest extends PersistenceCapableTest {
                         plugin -> assertThat(plugin).isInstanceOf(OssIndexVulnAnalyzerPlugin.class),
                         plugin -> assertThat(plugin).isInstanceOf(OsvVulnDataSourcePlugin.class),
                         plugin -> assertThat(plugin).isInstanceOf(SnykVulnAnalyzerPlugin.class),
+                        plugin -> assertThat(plugin).isInstanceOf(SonatypeGuideVulnAnalyzerPlugin.class),
                         plugin -> assertThat(plugin).isInstanceOf(TrivyVulnAnalyzerPlugin.class),
                         plugin -> assertThat(plugin).isInstanceOf(VulnDbVulnAnalyzerPlugin.class));
 

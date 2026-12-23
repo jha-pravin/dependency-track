@@ -33,6 +33,7 @@
         <module>internal</module>
         <module>oss-index</module>
         <module>snyk</module>
+        <module>sonatype-guide</module>
         <module>trivy</module>
         <module>vuln-db</module>
     </modules>
